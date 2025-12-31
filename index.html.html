@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Special Sakshi ❤️</title>
+    <style>
+        body { margin: 0; background: #fff5f7; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; text-align: center; }
+        .card { background: white; padding: 30px; border-radius: 25px; box-shadow: 0 15px 40px rgba(230, 57, 70, 0.2); border: 2px solid #e63946; width: 90%; max-width: 400px; min-height: 450px; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; animation: fadeIn 0.8s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        h1 { color: #e63946; font-size: 22px; margin-bottom: 10px; text-transform: uppercase; }
+        p { color: #444; font-size: 15px; line-height: 1.7; font-weight: 500; text-align: justify; margin: 10px 0; }
+        .btn { background: #e63946; color: white; border: none; padding: 14px 30px; border-radius: 30px; cursor: pointer; font-weight: bold; margin-top: 20px; font-size: 16px; box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3); transition: 0.3s; }
+        .btn:hover { transform: scale(1.05); background: #c32f3a; }
+        .hidden { display: none; }
+        .sticker { font-size: 45px; margin-bottom: 10px; animation: bounce 2s infinite; }
+        #countdown { font-size: 20px; font-weight: bold; color: white; background: #e63946; padding: 8px 15px; border-radius: 50px; margin: 10px 0; display: inline-block; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="card">
+        <div class="sticker">⏳</div>
+        <h1>Wait is Almost Over!</h1>
+        <div id="countdown">Loading...</div>
+        <p>Sakshi, as we stand on the edge of 2025, I just wanted to create something as unique as you. You've been the most amazing part of my year, and I couldn't let 2026 start without telling you how much you mean to me. Ready to see what's inside this digital envelope? Let’s go!</p>
+        <button class="btn" onclick="nextPage(1, 2)">Start the Journey ✨</button>
+    </div>
+
+    <div id="page2" class="card hidden">
+        <div class="sticker">💎</div>
+        <h1>The Rarest Gem</h1>
+        <p>Sakshi, you have this incredible talent of making everything better just by being there. In a world full of temporary vibes, your energy is so pure and real. I often find myself wondering how one person can be so kind, funny, and beautiful all at the same time. You truly are a masterpiece, and I'm just here admiring you every single day.</p>
+        <button class="btn" onclick="nextPage(2, 3)">Keep Reading ➡️</button>
+    </div>
+
+    <div id="page3" class="card hidden">
+        <div class="sticker">😊</div>
+        <h1>That Million-Dollar Smile</h1>
+        <p>Sach bolun toh Sakshi, tumhari smile na poore din ki thakaan mita deti hai. It's like a spark that lights up even the dullest moments. I hope 2026 brings you a million more reasons to keep laughing like you do. May your happiness be as endless as the stars in the sky. Kabhi apni ye masoomiyat aur smile khone mat dena, because it's your superpower.</p>
+        <button class="btn" onclick="nextPage(3, 4)">Aage Chalo ➡️</button>
+    </div>
+
+    <div id="page4" class="card hidden">
+        <div class="sticker">🎧</div>
+        <h1>Admiring You... Always</h1>
+        <p>Listening to 'Boyfriend' by Karan Aujla and it totally reminds me of the vibe you carry—bold, elegant, and irreplaceable. Just like the lyrics, main bhi bas tumhe admire karta rehta hoon. There’s something about the way you handle yourself that is so inspiring. You're not just a person to me; you're a whole vibe that I never want to lose. Stay the way you are!</p>
+        <button class="btn" onclick="nextPage(4, 5)">Next Page ➡️</button>
+    </div>
+
+    <div id="page5" class="card hidden">
+        <div class="sticker">🧿</div>
+        <h1>A Promise for 2026</h1>
+        <p>Naya saal aayega aur jayega, log badlenge aur waqt bhi badlega, but one thing will remain constant—my respect and support for you. I promise to be there whenever you need a cheerleader or just someone to listen to your stories. Tumhare sapne mere liye bhi utne hi important hain jitne tumhare liye. Let's make this new year a chapter of growth and pure joy together.</p>
+        <button class="btn" onclick="nextPage(5, 6)">Click for More ➡️</button>
+    </div>
+
+    <div id="page6" class="card hidden">
+        <div class="sticker">🔥</div>
+        <h1>Go Get It, Girl!</h1>
+        <p>Sakshi, I know you have big dreams for 2026, and I want you to know that I believe in you more than anything. May this year open doors to success that you never even imagined. You have the fire, the talent, and the heart to conquer everything you set your mind to. Don't let anything stop you because you are destined for greatness. I’ll be right here celebrating your wins!</p>
+        <button class="btn" onclick="nextPage(6, 7)">Almost there ➡️</button>
+    </div>
+
+    <div id="page7" class="card hidden">
+        <div class="sticker">📣</div>
+        <h1>Your Constant Support</h1>
+        <p>Chahe situation kaisi bhi ho, yaad rakhna ki tum akeli nahi ho. I will always have your back. Life can be a rollercoaster, but with someone like you, it’s a ride worth taking. Thank you for being such an important part of my life, Sakshi. You make me want to be a better person, and for that, I am eternally grateful. This is just the beginning of our bond.</p>
+        <button class="btn" onclick="nextPage(7, 8)">Final Surprise ➡️</button>
+    </div>
+
+    <div id="page8" class="card hidden">
+        <div class="sticker">🥂</div>
+        <h1>Happy New Year, Sakshi!</h1>
+        <p>Finally, the clock is ticking and 2026 is here! May this be the year of your dreams, your laughter, and your most beautiful memories. Happy New Year to the most special girl I know. Let’s make this year legendary! I hope you liked this little digital gift. Cheers to a fresh start and a million more moments of 'Admiring You'!</p>
+        <button class="btn" onclick="location.reload()">Reset ❤️</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // Target: Jan 1, 2026 00:00:00 India Time
+        const targetDate = new Date("Jan 1, 2026 00:00:00").getTime();
+
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown").innerHTML = hours + "h " + minutes + "m " + seconds + "s ";
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "HAPPY NEW YEAR 2026! 🎉";
+            }
+        }, 1000);
+
+        function nextPage(current, next) {
+            document.getElementById('page' + current).classList.add('hidden');
+            document.getElementById('page' + next).classList.remove('hidden');
+            if(current === 1) {
+                var audio = document.getElementById('bgMusic');
+                audio.play().catch(e => console.log("Music click ke baad chalega."));
+            }
+        }
+    </script>
+</body>
+</html>
